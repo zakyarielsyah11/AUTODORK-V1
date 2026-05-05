@@ -1,0 +1,630 @@
+[
+    {
+        "url": "https://kominfo.cilacapkab.go.id/#",
+        "score": 610,
+        "severity": "CRITICAL",
+        "confidence": 100,
+        "hash": "3177497b688f1687f192f3545d8b655c",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 5,
+                "source": "content",
+                "snippet": "-end}.wp-block-joinchat-button:not(.is-vertical).is-content-justification-space-between{justify-content:space-between}.wp-block-joinchat-button figure{align-items:"
+            },
+            {
+                "category": "judi",
+                "keyword": "slot",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            },
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 92,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "http://kominfo.cilacapkab.go.id",
+        "score": 610,
+        "severity": "CRITICAL",
+        "confidence": 100,
+        "hash": "3beb2ffe19f8281091997e6573df2463",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 5,
+                "source": "content",
+                "snippet": "-end}.wp-block-joinchat-button:not(.is-vertical).is-content-justification-space-between{justify-content:space-between}.wp-block-joinchat-button figure{align-items:"
+            },
+            {
+                "category": "judi",
+                "keyword": "slot",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            },
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 92,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id#elementor-action%3Aaction%3Dpopup%3Aclose%26settings%3DeyJkb19ub3Rfc2hvd19hZ2FpbiI6IiJ9",
+        "score": 610,
+        "severity": "CRITICAL",
+        "confidence": 100,
+        "hash": "31296f6a84003cf7a95776913d4cb7b7",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 5,
+                "source": "content",
+                "snippet": "-end}.wp-block-joinchat-button:not(.is-vertical).is-content-justification-space-between{justify-content:space-between}.wp-block-joinchat-button figure{align-items:"
+            },
+            {
+                "category": "judi",
+                "keyword": "slot",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            },
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 92,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "http://kominfo.cilacapkab.go.id#elementor-action%3Aaction%3Dpopup%3Aclose%26settings%3DeyJkb19ub3Rfc2hvd19hZ2FpbiI6IiJ9",
+        "score": 610,
+        "severity": "CRITICAL",
+        "confidence": 100,
+        "hash": "e37a6a5d3552ae6307b9133fa403c736",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 5,
+                "source": "content",
+                "snippet": "-end}.wp-block-joinchat-button:not(.is-vertical).is-content-justification-space-between{justify-content:space-between}.wp-block-joinchat-button figure{align-items:"
+            },
+            {
+                "category": "judi",
+                "keyword": "slot",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            },
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 92,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/",
+        "score": 610,
+        "severity": "CRITICAL",
+        "confidence": 100,
+        "hash": "44a46e56edb5f0c9be411cb992cc5180",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 5,
+                "source": "content",
+                "snippet": "-end}.wp-block-joinchat-button:not(.is-vertical).is-content-justification-space-between{justify-content:space-between}.wp-block-joinchat-button figure{align-items:"
+            },
+            {
+                "category": "judi",
+                "keyword": "slot",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            },
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 92,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id",
+        "score": 610,
+        "severity": "CRITICAL",
+        "confidence": 100,
+        "hash": "6efa567bd8ea9ce0592d45f50b3ad2ff",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 5,
+                "source": "content",
+                "snippet": "-end}.wp-block-joinchat-button:not(.is-vertical).is-content-justification-space-between{justify-content:space-between}.wp-block-joinchat-button figure{align-items:"
+            },
+            {
+                "category": "judi",
+                "keyword": "slot",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            },
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 92,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/informasi-publik/pemohonan-informasi-publik/pemohonan-informasi-online/",
+        "score": 15,
+        "severity": "LOW",
+        "confidence": 15,
+        "hash": "d0f65bd6cd7d95bc6e727332f26872d6",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 3,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/seleksi-terbuka-calon-direksi-pt-csa-ta-2023/",
+        "score": 15,
+        "severity": "LOW",
+        "confidence": 15,
+        "hash": "4b8eba282eebea27fb45b0ad8a8ef692",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 3,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/cilacap-news/",
+        "score": 15,
+        "severity": "LOW",
+        "confidence": 15,
+        "hash": "41431cff99778adb827191890c412ef5",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 3,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/cilacap-news-30-desember-2025/",
+        "score": 10,
+        "severity": "LOW",
+        "confidence": 10,
+        "hash": "a46188601807faa15df9fb4af53840fc",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 2,
+                "source": "content",
+                "snippet": "nN0JTPhyKiJRAzdC9VzsEHskPEngIEhws93miUQZiY4c3XKGAXI9uTLy05iIUwJUw.g2lmxSGYUSIjdSBETKaFoJCUf9FHAa.mkyfq9xYxYQSYE5oaebuqz2pxSOzun03Gogb_0sSMyUFSp6_nWeMZcGAnp_q7gUDJI"
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/laporan-isu-hoaks/",
+        "score": 10,
+        "severity": "LOW",
+        "confidence": 10,
+        "hash": "2c088e9c5f6d777528d2e678ada3bbc2",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 2,
+                "source": "content",
+                "snippet": "0Ew3hmjK8d08LsShQ_f8jzwFLJOvorV737nDrpvCxn3mDn.CiPw40VW0e9kZXmR5OZ4mpIncfg2ptS5PbEtCagFwwAeqXCNaavF16JdG_OWYSefm.DbUr8OzVOA48CiURSTyYB4PdPZt2uWjhnzeNsKJ0NEQ9a_qnlm"
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/12959-2/",
+        "score": 10,
+        "severity": "LOW",
+        "confidence": 10,
+        "hash": "44dee402ead0a6f7e01597de156e6351",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 2,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/profil/",
+        "score": 10,
+        "severity": "LOW",
+        "confidence": 10,
+        "hash": "7eab102de6743c5a280c565cd7172f67",
+        "findings": [
+            {
+                "category": "judi",
+                "keyword": "bet",
+                "matches": 2,
+                "source": "content",
+                "snippet": "G3ONdOkt90nFl2fAwK2fwrYLCFt9HXdPLAlMG_00_DmCXl4QadxZtPHBaZ2NoPdo7wm6mSLUkD1yzIbobETMWjH0_CC0_ebL0vJzJoZLi.Sag0fsDpvKU8aYz0',mdrd: '2mQSHF8_crK_hviu.VxKi5AsxBQCNy1n"
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/cilacap-news-29-desember-2025/",
+        "score": 10,
+        "severity": "LOW",
+        "confidence": 10,
+        "hash": "f6cb990bd999c33345cce8bf0cdb09b4",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 2,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/neraca/",
+        "score": 10,
+        "severity": "LOW",
+        "confidence": 10,
+        "hash": "4c0575f87621da93b73be0da9c2bfaec",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 2,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/2025/07/31/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "99a595907adc749be836f271255edc04",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/galery/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "dbfb6703ca1f4e182b41cc6eb215ce69",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/tingkatkan-kualitas-hidup-masyarakat-dwp-kabupaten-cilacap-gelar-beragam-sosialisasi/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "eea5027267024f73aa408c0e3756a527",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/page/77/?_nonce=de091b4454&id=2159",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "733ee925f399f562eda482d947f415e7",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/profil/kelembagaan/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "9ea69055d570b3a470ca432209a08085",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/informasi-publik/pemohonan-informasi-publik/form-pengajuan-keberatan/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "6b9fb50e09b462a4980b1005be29bedf",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/category/pengumuman/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "598f5f6d30e239bd9c9aedd5c2303dd6",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/profil/profil-pejabat/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "fcb1b49a8846662571d701f6633fb3f8",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/page/3/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "06fbec99a48efadf696361d9ce975305",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/informasi-berkala/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "c9ed09baac0c32dbe299f4a4098230e2",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/pengumuman-seleksi-terbuka-calon-direktur-utama-dan-direktur-umum-perusahaan-umum-daerah-air-minum-tirta-wijaya-kabupaten-cilacap-tahun-2024/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "ade2ed8b8e9f1789a92c53e1eb0db460",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/basis-data/daftar-radio-komunitas/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "d257af5a9469b5f48ffe864bc3cd2c49",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/ratusan-pemancing-ikuti-nusantara-fishing-tournament-cilacap/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "5cf33903bff5b1a9be1ef47a3889804e",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/basis-data/data-menara/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "9c01c18e99a2a4e554379e92857e22a4",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/informasi-serta-merta/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "1d4f2a272700bb247ce2aef12ea585b2",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/profil/bagan-organisasi-kominfo/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "289d405b95ae4ed249365c1052cc0f4b",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/standar-pelayanan/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "21649273d4fbd9ee246933d6a45bc6c8",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/category/berita/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "340fa3be2d19b5c04cbd8f02e01115c1",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    },
+    {
+        "url": "https://kominfo.cilacapkab.go.id/page/5/",
+        "score": 5,
+        "severity": "LOW",
+        "confidence": 5,
+        "hash": "1dc9a35de020a3b53b70450c20091182",
+        "findings": [
+            {
+                "category": "porn",
+                "keyword": "18+",
+                "matches": 1,
+                "source": "content",
+                "snippet": ""
+            }
+        ]
+    }
+]
